@@ -137,9 +137,9 @@ and tooling that turns prompts into shipped, tested code.
 
 <!-- Mis à jour automatiquement par l'Action `activity` (github-activity-readme). -->
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#14](https://github.com/RemyLespagnol/fleet-sandbox/pull/14) in [RemyLespagnol/fleet-sandbox](https://github.com/RemyLespagnol/fleet-sandbox)
-2. 🗣 Commented on [#14](https://github.com/RemyLespagnol/fleet-sandbox/pull/14#issuecomment-7465186540) in [RemyLespagnol/fleet-sandbox](https://github.com/RemyLespagnol/fleet-sandbox)
-3. 🗣 Commented on [#13](https://github.com/RemyLespagnol/fleet-sandbox/issues/13#issuecomment-7465186077) in [RemyLespagnol/fleet-sandbox](https://github.com/RemyLespagnol/fleet-sandbox)
+1. 🗣 Commented on [#16423](https://github.com/prebid/Prebid.js/pull/16423#issuecomment-7513579747) in [prebid/Prebid.js](https://github.com/prebid/Prebid.js)
+2. ❌ Closed PR [#14](https://github.com/RemyLespagnol/fleet-sandbox/pull/14) in [RemyLespagnol/fleet-sandbox](https://github.com/RemyLespagnol/fleet-sandbox)
+3. 🗣 Commented on [#14](https://github.com/RemyLespagnol/fleet-sandbox/pull/14#issuecomment-7465186540) in [RemyLespagnol/fleet-sandbox](https://github.com/RemyLespagnol/fleet-sandbox)
 <!--END_SECTION:activity-->
 
 ---
