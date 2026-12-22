@@ -137,9 +137,9 @@ and tooling that turns prompts into shipped, tested code.
 
 <!-- Mis à jour automatiquement par l'Action `activity` (github-activity-readme). -->
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#16423](https://github.com/prebid/Prebid.js/pull/16423#issuecomment-7513579747) in [prebid/Prebid.js](https://github.com/prebid/Prebid.js)
-2. ❌ Closed PR [#14](https://github.com/RemyLespagnol/fleet-sandbox/pull/14) in [RemyLespagnol/fleet-sandbox](https://github.com/RemyLespagnol/fleet-sandbox)
-3. 🗣 Commented on [#14](https://github.com/RemyLespagnol/fleet-sandbox/pull/14#issuecomment-7465186540) in [RemyLespagnol/fleet-sandbox](https://github.com/RemyLespagnol/fleet-sandbox)
+1. 🗣 Commented on [#7](https://github.com/RemyLespagnol/cursor-coworker/pull/7#issuecomment-7914692566) in [RemyLespagnol/cursor-coworker](https://github.com/RemyLespagnol/cursor-coworker)
+2. 🗣 Commented on [#15](https://github.com/RemyLespagnol/haiku-scribe/pull/15#issuecomment-7914486826) in [RemyLespagnol/haiku-scribe](https://github.com/RemyLespagnol/haiku-scribe)
+3. 🗣 Commented on [#8](https://github.com/RemyLespagnol/sharp-compact/pull/8#issuecomment-7914447485) in [RemyLespagnol/sharp-compact](https://github.com/RemyLespagnol/sharp-compact)
 <!--END_SECTION:activity-->
 
 ---
