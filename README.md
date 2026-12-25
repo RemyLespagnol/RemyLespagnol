@@ -137,9 +137,9 @@ and tooling that turns prompts into shipped, tested code.
 
 <!-- Mis à jour automatiquement par l'Action `activity` (github-activity-readme). -->
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7](https://github.com/RemyLespagnol/cursor-coworker/pull/7#issuecomment-7914692566) in [RemyLespagnol/cursor-coworker](https://github.com/RemyLespagnol/cursor-coworker)
-2. 🗣 Commented on [#15](https://github.com/RemyLespagnol/haiku-scribe/pull/15#issuecomment-7914486826) in [RemyLespagnol/haiku-scribe](https://github.com/RemyLespagnol/haiku-scribe)
-3. 🗣 Commented on [#8](https://github.com/RemyLespagnol/sharp-compact/pull/8#issuecomment-7914447485) in [RemyLespagnol/sharp-compact](https://github.com/RemyLespagnol/sharp-compact)
+1. 💪 Opened PR [#49](https://github.com/sgoger/polyjuice/pull/49) in [sgoger/polyjuice](https://github.com/sgoger/polyjuice)
+2. 🗣 Commented on [#7](https://github.com/RemyLespagnol/cursor-coworker/pull/7#issuecomment-7914692566) in [RemyLespagnol/cursor-coworker](https://github.com/RemyLespagnol/cursor-coworker)
+3. 🗣 Commented on [#15](https://github.com/RemyLespagnol/haiku-scribe/pull/15#issuecomment-7914486826) in [RemyLespagnol/haiku-scribe](https://github.com/RemyLespagnol/haiku-scribe)
 <!--END_SECTION:activity-->
 
 ---
